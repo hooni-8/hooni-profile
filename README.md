@@ -1,5 +1,14 @@
 # Getting Started with Create React App
 
+## Portfolio design
+
+The approved Figma layout is implemented at `/`. Each project has a direct detail URL at `/projects/:projectId`.
+
+- Edit `src/data/portfolio.js` to add projects (newest first), career entries, capabilities, or contact information. Keep project IDs stable so shared detail links keep working. Set `current: true` for an ongoing project; optional `period` and `detailPeriod` override the formatted duration.
+- Shared responsive styles live in `src/styles/index.css`. Project, career, and AI service grids stretch their cards to equal heights while allowing longer content to grow.
+- Run `npm test -- --watchAll=false --runInBand` and `npm run build` to validate changes.
+- Production hosting must serve `index.html` for application routes, including `/projects/*`, so direct links and refreshes resolve correctly.
+
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
