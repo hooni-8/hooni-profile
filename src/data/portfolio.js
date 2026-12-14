@@ -30,6 +30,7 @@ const sourceProjects = [
         },
         {
             id: 5,
+            hasServices: true,
             summary: 'OpenAI API 기반 AI 서비스 3종의 기능 구현과 배포',
             title: "자사 AI 연동 서비스",
             tags: ["Java", "Spring Boot", "React", "MyBatis", "PostgreSQL", "OpenAI API"],
@@ -38,6 +39,9 @@ const sourceProjects = [
             teamSize: "5",
             role: "Full Stack",
             tasks: ["대한민국 소프트웨어 대전 2024 참가 (2024.12.03 ~ 2024.12.05)", "AI 기반 서비스 3종 개발 및 배포"],
+            participation: [
+                { title: '대한민국 소프트웨어 대전 2024', description: '2024.12.03 — 2024.12.05 · 전시 부스 운영 및 서비스 시연 참여' }
+            ],
             subProjects: [
                 {
                     name: "COMES MINDMAP",
